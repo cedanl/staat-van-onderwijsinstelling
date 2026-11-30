@@ -6,6 +6,8 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 <!-- badges: end -->
 
+> Onderdeel van de projectpagina [Sectorale informatievoorziening](https://github.com/cedanl/sectorale-informatievoorziening).
+
 Met staat1cho maak je van de 1cijferHO-levering van DUO een **analysebestand** over studiesucces aan je eigen instelling: één regel per student met instroom, rendement (diploma binnen 3, 5 en 8 jaar), uitval (binnen 1 en 3 jaar) en studiewissel, volgens vaste, gedocumenteerde definities. Dat bestand is de kern. Je opent het in Excel, Power BI, SPSS of Python, koppelt het aan je eigen gegevens (zoals een indeling in domeinen of academies) of neemt de berekening op in je eigen R-pipeline, [zie De data zelf gebruiken](#de-data-zelf-gebruiken).
 
 Het dashboard laat dezelfde cijfers direct in je browser zien en maakt een benchmarkrapport in Excel dat je met andere instellingen kunt delen.
